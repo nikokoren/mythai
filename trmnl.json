@@ -1,35 +1,27 @@
 {
   "daily": {
-    "date": "2026-11-28",
-    "day_index": 20785,
-    "index": 103,
+    "date": "2026-11-29",
+    "day_index": 20786,
+    "index": 104,
     "word": {
-      "thai": "ต้ม",
-      "rtgs": "tom",
-      "pos": "Verb",
-      "gloss_de": "kochen; sieden",
-      "topic": "Essen & Trinken",
-      "example_th": "แม่ ต้ม ซุปไก่ตอนเย็น",
-      "example_de": "Mama kocht abends Hühnersuppe.",
+      "thai": "ฤดูร้อน",
+      "rtgs": "ruedu ron",
+      "pos": "Nomen",
+      "gloss_de": "Sommer",
+      "topic": "Wetter & Jahreszeiten",
+      "example_th": "ฤดูร้อน ต้องดื่มน้ำมากขึ้น",
+      "example_de": "Im Sommer sollte man mehr Wasser trinken.",
       "tone": {
-        "syllables": [
-          {
-            "glyph": "ต้ม",
-            "class": "Mittelkonsonant",
-            "syllable": "geschlossen",
-            "length": "kurz",
-            "tone": "fallend"
-          }
-        ],
+        "syllables": null,
         "initial_class": "Mittelkonsonant",
-        "rule_hint": "Mittelkonsonant + geschlossene Silbe + kurzer Vokal + Tonzeichen ้ -> fallend",
-        "source": "regelbasiert berechnet"
+        "rule_hint": null,
+        "source": "unvollstaendig"
       },
-      "forvo_slug": "ต้ม"
+      "forvo_slug": "ฤดูร้อน"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1795888898.5621488,
+  "phase": "vormittag",
+  "last_updated": 1795923433.988031,
   "word_count": 383,
   "cycle": 54
 }
