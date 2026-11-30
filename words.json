@@ -7770,29 +7770,29 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1795977401.071318,
+  "last_updated": 1796011496.8394847,
   "daily": {
-    "date": "2026-11-29",
-    "day_index": 20786,
-    "index": 104,
+    "date": "2026-11-30",
+    "day_index": 20787,
+    "index": 105,
     "word": {
-      "thai": "ฤดูร้อน",
-      "rtgs": "ruedu ron",
-      "pos": "Nomen",
-      "gloss_de": "Sommer",
-      "topic": "Wetter & Jahreszeiten",
-      "example_th": "ฤดูร้อน ต้องดื่มน้ำมากขึ้น",
-      "example_de": "Im Sommer sollte man mehr Wasser trinken.",
+      "thai": "ขอบคุณ",
+      "rtgs": "khop khun",
+      "pos": "Interjektion/Verb",
+      "gloss_de": "Danke",
+      "topic": "Begruessung & Hoeflichkeit",
+      "example_th": "เธอกล่าว ขอบคุณ สำหรับความช่วยเหลือ",
+      "example_de": "Sie sagte Danke für die Hilfe.",
       "tone": {
         "syllables": null,
-        "initial_class": "Mittelkonsonant",
+        "initial_class": "Hochkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "ฤดูร้อน"
+      "forvo_slug": "ขอบคุณ"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
