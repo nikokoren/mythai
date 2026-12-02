@@ -1,35 +1,35 @@
 {
   "daily": {
-    "date": "2026-12-01",
-    "day_index": 20788,
-    "index": 106,
+    "date": "2026-12-02",
+    "day_index": 20789,
+    "index": 107,
     "word": {
-      "thai": "ถูก",
-      "rtgs": "thuk",
+      "thai": "เขียว",
+      "rtgs": "khiao",
       "pos": "Adjektiv",
-      "gloss_de": "billig; korrekt",
-      "topic": "Einkaufen & Geld",
-      "example_th": "ของชิ้นนี้ ถูก และคุ้มค่า",
-      "example_de": "Dieses Stück ist günstig und sein Geld wert.",
+      "gloss_de": "grün",
+      "topic": "Farben",
+      "example_th": "ต้นไม้ใบ เขียว สดชื่น",
+      "example_de": "Die grünen Blätter wirken frisch.",
       "tone": {
         "syllables": [
           {
-            "glyph": "ถูก",
+            "glyph": "เขียว",
             "class": "Hochkonsonant",
             "syllable": "geschlossen",
             "length": "lang",
-            "tone": "tief"
+            "tone": "steigend"
           }
         ],
         "initial_class": "Hochkonsonant",
-        "rule_hint": "Hochkonsonant + geschlossene Silbe + langer Vokal -> tief",
+        "rule_hint": "Hochkonsonant + geschlossene Silbe + langer Vokal -> steigend",
         "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "ถูก"
+      "forvo_slug": "เขียว"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1796125216.9640877,
+  "phase": "vormittag",
+  "last_updated": 1796197458.0120742,
   "word_count": 383,
   "cycle": 54
 }
