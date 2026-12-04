@@ -1,27 +1,27 @@
 {
   "daily": {
-    "date": "2026-12-03",
-    "day_index": 20790,
-    "index": 108,
+    "date": "2026-12-04",
+    "day_index": 20791,
+    "index": 109,
     "word": {
-      "thai": "ภาษา",
-      "rtgs": "phasa",
+      "thai": "นักดนตรี",
+      "rtgs": "nak dontri",
       "pos": "Nomen",
-      "gloss_de": "Sprache",
-      "topic": "Sprachen & Laender",
-      "example_th": "ฉันชอบเรียน ภาษา ใหม่ๆ",
-      "example_de": "Ich lerne gern neue Sprachen.",
+      "gloss_de": "Musiker/in",
+      "topic": "Arbeit & Beruf",
+      "example_th": "เขาเป็นนักดนตรี เล่นกีตาร์",
+      "example_de": "Er ist Musiker und spielt Gitarre.",
       "tone": {
         "syllables": null,
         "initial_class": "Tiefkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "ภาษา"
+      "forvo_slug": "นักดนตรี"
     }
   },
   "phase": "nachmittag",
-  "last_updated": 1796300678.1426141,
+  "last_updated": 1796383770.3886173,
   "word_count": 383,
   "cycle": 54
 }
