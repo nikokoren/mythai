@@ -7770,29 +7770,29 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1796383770.3886173,
+  "last_updated": 1796443887.8424985,
   "daily": {
-    "date": "2026-12-04",
-    "day_index": 20791,
-    "index": 109,
+    "date": "2026-12-05",
+    "day_index": 20792,
+    "index": 110,
     "word": {
-      "thai": "นักดนตรี",
-      "rtgs": "nak dontri",
+      "thai": "วันอาทิตย์",
+      "rtgs": "wan athit",
       "pos": "Nomen",
-      "gloss_de": "Musiker/in",
-      "topic": "Arbeit & Beruf",
-      "example_th": "เขาเป็นนักดนตรี เล่นกีตาร์",
-      "example_de": "Er ist Musiker und spielt Gitarre.",
+      "gloss_de": "Sonntag",
+      "topic": "Zeit & Kalender",
+      "example_th": "วันอาทิตย์ เราพักผ่อนที่บ้าน",
+      "example_de": "Am Sonntag ruhen wir uns zu Hause aus.",
       "tone": {
         "syllables": null,
         "initial_class": "Tiefkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "นักดนตรี"
+      "forvo_slug": "วันอาทิตย์"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
