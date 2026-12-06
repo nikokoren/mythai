@@ -7770,29 +7770,29 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1796496101.1455858,
+  "last_updated": 1796528812.4593787,
   "daily": {
-    "date": "2026-12-05",
-    "day_index": 20792,
-    "index": 110,
+    "date": "2026-12-06",
+    "day_index": 20793,
+    "index": 111,
     "word": {
-      "thai": "วันอาทิตย์",
-      "rtgs": "wan athit",
+      "thai": "โรงแรม",
+      "rtgs": "rong raem",
       "pos": "Nomen",
-      "gloss_de": "Sonntag",
-      "topic": "Zeit & Kalender",
-      "example_th": "วันอาทิตย์ เราพักผ่อนที่บ้าน",
-      "example_de": "Am Sonntag ruhen wir uns zu Hause aus.",
+      "gloss_de": "Hotel",
+      "topic": "Reisen & Verkehr",
+      "example_th": "เราเลือก โรงแรม ใกล้สถานี",
+      "example_de": "Wir wählen ein Hotel in der Nähe des Bahnhofs.",
       "tone": {
         "syllables": null,
         "initial_class": "Tiefkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "วันอาทิตย์"
+      "forvo_slug": "โรงแรม"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
