@@ -7770,29 +7770,29 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1796582212.2021897,
+  "last_updated": 1796616489.410447,
   "daily": {
-    "date": "2026-12-06",
-    "day_index": 20793,
-    "index": 111,
+    "date": "2026-12-07",
+    "day_index": 20794,
+    "index": 112,
     "word": {
-      "thai": "โรงแรม",
-      "rtgs": "rong raem",
+      "thai": "ผู้หญิง",
+      "rtgs": "phuying",
       "pos": "Nomen",
-      "gloss_de": "Hotel",
-      "topic": "Reisen & Verkehr",
-      "example_th": "เราเลือก โรงแรม ใกล้สถานี",
-      "example_de": "Wir wählen ein Hotel in der Nähe des Bahnhofs.",
+      "gloss_de": "Frau; weiblich",
+      "topic": "Familie & Menschen",
+      "example_th": "ผู้หญิง คนนั้นเป็นครู",
+      "example_de": "Diese Frau ist Lehrerin.",
       "tone": {
         "syllables": null,
-        "initial_class": "Tiefkonsonant",
+        "initial_class": "Hochkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "โรงแรม"
+      "forvo_slug": "ผู้หญิง"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
