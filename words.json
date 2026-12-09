@@ -7770,29 +7770,37 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1796766600.6313226,
+  "last_updated": 1796801715.0641923,
   "daily": {
-    "date": "2026-12-08",
-    "day_index": 20795,
-    "index": 113,
+    "date": "2026-12-09",
+    "day_index": 20796,
+    "index": 114,
     "word": {
-      "thai": "ใกล้ชิด",
-      "rtgs": "klai chit",
-      "pos": "Adjektiv",
-      "gloss_de": "nah; eng",
-      "topic": "Richtung & Ort",
-      "example_th": "โปรดรักษาระยะห่าง ไม่ต้อง ใกล้ชิด เกินไป",
-      "example_de": "Bitte halte Abstand, nicht zu nah.",
+      "thai": "พัน",
+      "rtgs": "phan",
+      "pos": "Numerale",
+      "gloss_de": "tausend",
+      "topic": "Zahlen",
+      "example_th": "ค่าห้องคืนละหนึ่งพันบาท",
+      "example_de": "Das Zimmer kostet tausend Baht pro Nacht.",
       "tone": {
-        "syllables": null,
-        "initial_class": "Mittelkonsonant",
-        "rule_hint": null,
-        "source": "unvollstaendig"
+        "syllables": [
+          {
+            "glyph": "พัน",
+            "class": "Tiefkonsonant",
+            "syllable": "geschlossen",
+            "length": "kurz",
+            "tone": "mittel"
+          }
+        ],
+        "initial_class": "Tiefkonsonant",
+        "rule_hint": "Tiefkonsonant + geschlossene Silbe + kurzer Vokal -> mittel",
+        "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "ใกล้ชิด"
+      "forvo_slug": "พัน"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
