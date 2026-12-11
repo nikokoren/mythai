@@ -1,27 +1,35 @@
 {
   "daily": {
-    "date": "2026-12-10",
-    "day_index": 20797,
-    "index": 115,
+    "date": "2026-12-11",
+    "day_index": 20798,
+    "index": 116,
     "word": {
-      "thai": "สกปรก",
-      "rtgs": "sokkaprok",
-      "pos": "Adjektiv",
-      "gloss_de": "schmutzig",
-      "topic": "Wohnen & Haushalt",
-      "example_th": "รองเท้า สกปรก เพราะฝน",
-      "example_de": "Die Schuhe sind wegen des Regens schmutzig.",
+      "thai": "บอก",
+      "rtgs": "bok",
+      "pos": "Verb",
+      "gloss_de": "sagen; mitteilen",
+      "topic": "Gefuehle & Kommunikation",
+      "example_th": "ช่วย บอก เส้นทางหน่อยได้ไหม",
+      "example_de": "Können Sie mir den Weg sagen?",
       "tone": {
-        "syllables": null,
-        "initial_class": "Hochkonsonant",
-        "rule_hint": null,
-        "source": "unvollstaendig"
+        "syllables": [
+          {
+            "glyph": "บอก",
+            "class": "Mittelkonsonant",
+            "syllable": "geschlossen",
+            "length": "lang",
+            "tone": "tief"
+          }
+        ],
+        "initial_class": "Mittelkonsonant",
+        "rule_hint": "Mittelkonsonant + geschlossene Silbe + langer Vokal -> tief",
+        "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "สกปรก"
+      "forvo_slug": "บอก"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1796901116.7823567,
+  "phase": "vormittag",
+  "last_updated": 1796958512.5228753,
   "word_count": 383,
   "cycle": 54
 }
