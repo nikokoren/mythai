@@ -7770,37 +7770,29 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1796990303.0051074,
+  "last_updated": 1797044790.811615,
   "daily": {
-    "date": "2026-12-11",
-    "day_index": 20798,
-    "index": 116,
+    "date": "2026-12-12",
+    "day_index": 20799,
+    "index": 117,
     "word": {
-      "thai": "บอก",
-      "rtgs": "bok",
-      "pos": "Verb",
-      "gloss_de": "sagen; mitteilen",
-      "topic": "Gefuehle & Kommunikation",
-      "example_th": "ช่วย บอก เส้นทางหน่อยได้ไหม",
-      "example_de": "Können Sie mir den Weg sagen?",
+      "thai": "น้ำผลไม้",
+      "rtgs": "nam phonlamai",
+      "pos": "Nomen",
+      "gloss_de": "Saft",
+      "topic": "Essen & Trinken",
+      "example_th": "ฉันชอบ น้ำผลไม้ ส้มสด",
+      "example_de": "Ich mag frischen Orangensaft.",
       "tone": {
-        "syllables": [
-          {
-            "glyph": "บอก",
-            "class": "Mittelkonsonant",
-            "syllable": "geschlossen",
-            "length": "lang",
-            "tone": "tief"
-          }
-        ],
-        "initial_class": "Mittelkonsonant",
-        "rule_hint": "Mittelkonsonant + geschlossene Silbe + langer Vokal -> tief",
-        "source": "regelbasiert berechnet"
+        "syllables": null,
+        "initial_class": "Tiefkonsonant",
+        "rule_hint": null,
+        "source": "unvollstaendig"
       },
-      "forvo_slug": "บอก"
+      "forvo_slug": "น้ำผลไม้"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
