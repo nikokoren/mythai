@@ -7770,29 +7770,37 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1797077735.008592,
+  "last_updated": 1797126864.9961588,
   "daily": {
-    "date": "2026-12-12",
-    "day_index": 20799,
-    "index": 117,
+    "date": "2026-12-13",
+    "day_index": 20800,
+    "index": 118,
     "word": {
-      "thai": "น้ำผลไม้",
-      "rtgs": "nam phonlamai",
-      "pos": "Nomen",
-      "gloss_de": "Saft",
-      "topic": "Essen & Trinken",
-      "example_th": "ฉันชอบ น้ำผลไม้ ส้มสด",
-      "example_de": "Ich mag frischen Orangensaft.",
+      "thai": "แห้ง",
+      "rtgs": "haeng",
+      "pos": "Adjektiv",
+      "gloss_de": "trocken",
+      "topic": "Eigenschaften",
+      "example_th": "ผ้าแห้งแล้ว",
+      "example_de": "Die Wäsche ist trocken.",
       "tone": {
-        "syllables": null,
-        "initial_class": "Tiefkonsonant",
-        "rule_hint": null,
-        "source": "unvollstaendig"
+        "syllables": [
+          {
+            "glyph": "แห้ง",
+            "class": "Hochkonsonant",
+            "syllable": "offen",
+            "length": "lang",
+            "tone": "fallend"
+          }
+        ],
+        "initial_class": "Hochkonsonant",
+        "rule_hint": "Hochkonsonant + offene Silbe + langer Vokal + Tonzeichen ้ -> fallend",
+        "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "น้ำผลไม้"
+      "forvo_slug": "แห้ง"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
