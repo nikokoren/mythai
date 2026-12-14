@@ -7770,34 +7770,34 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1797126864.9961588,
+  "last_updated": 1797212367.6363742,
   "daily": {
-    "date": "2026-12-13",
-    "day_index": 20800,
-    "index": 118,
+    "date": "2026-12-14",
+    "day_index": 20801,
+    "index": 119,
     "word": {
-      "thai": "แห้ง",
-      "rtgs": "haeng",
-      "pos": "Adjektiv",
-      "gloss_de": "trocken",
-      "topic": "Eigenschaften",
-      "example_th": "ผ้าแห้งแล้ว",
-      "example_de": "Die Wäsche ist trocken.",
+      "thai": "สอน",
+      "rtgs": "son",
+      "pos": "Verb",
+      "gloss_de": "unterrichten",
+      "topic": "Schule & Lernen",
+      "example_th": "ครู สอน ภาษาอังกฤษเก่งมาก",
+      "example_de": "Die Lehrerin unterrichtet sehr gut Englisch.",
       "tone": {
         "syllables": [
           {
-            "glyph": "แห้ง",
+            "glyph": "สอน",
             "class": "Hochkonsonant",
-            "syllable": "offen",
+            "syllable": "geschlossen",
             "length": "lang",
-            "tone": "fallend"
+            "tone": "steigend"
           }
         ],
         "initial_class": "Hochkonsonant",
-        "rule_hint": "Hochkonsonant + offene Silbe + langer Vokal + Tonzeichen ้ -> fallend",
+        "rule_hint": "Hochkonsonant + geschlossene Silbe + langer Vokal -> steigend",
         "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "แห้ง"
+      "forvo_slug": "สอน"
     }
   },
   "word_count": 383,
