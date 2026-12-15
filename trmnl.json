@@ -1,35 +1,35 @@
 {
   "daily": {
-    "date": "2026-12-14",
-    "day_index": 20801,
-    "index": 119,
+    "date": "2026-12-15",
+    "day_index": 20802,
+    "index": 120,
     "word": {
-      "thai": "สอน",
-      "rtgs": "son",
-      "pos": "Verb",
-      "gloss_de": "unterrichten",
-      "topic": "Schule & Lernen",
-      "example_th": "ครู สอน ภาษาอังกฤษเก่งมาก",
-      "example_de": "Die Lehrerin unterrichtet sehr gut Englisch.",
+      "thai": "หัว",
+      "rtgs": "hua",
+      "pos": "Nomen",
+      "gloss_de": "Kopf",
+      "topic": "Gesundheit & Koerper",
+      "example_th": "ปวดหัวนิดหน่อย",
+      "example_de": "Ich habe ein bisschen Kopfschmerzen.",
       "tone": {
         "syllables": [
           {
-            "glyph": "สอน",
+            "glyph": "หัว",
             "class": "Hochkonsonant",
-            "syllable": "geschlossen",
+            "syllable": "offen",
             "length": "lang",
             "tone": "steigend"
           }
         ],
         "initial_class": "Hochkonsonant",
-        "rule_hint": "Hochkonsonant + geschlossene Silbe + langer Vokal -> steigend",
+        "rule_hint": "Hochkonsonant + offene Silbe + langer Vokal -> steigend",
         "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "สอน"
+      "forvo_slug": "หัว"
     }
   },
   "phase": "vormittag",
-  "last_updated": 1797212367.6363742,
+  "last_updated": 1797319639.4093335,
   "word_count": 383,
   "cycle": 54
 }
