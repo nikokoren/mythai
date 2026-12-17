@@ -7770,37 +7770,37 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1797450596.7470796,
+  "last_updated": 1797476921.7255511,
   "daily": {
-    "date": "2026-12-16",
-    "day_index": 20803,
-    "index": 121,
+    "date": "2026-12-17",
+    "day_index": 20804,
+    "index": 122,
     "word": {
-      "thai": "นอน",
-      "rtgs": "non",
-      "pos": "Verb",
-      "gloss_de": "schlafen; liegen",
-      "topic": "Alltagsverben",
-      "example_th": "เด็กนอนหลับแล้ว",
-      "example_de": "Das Kind schlaeft schon.",
+      "thai": "เล่ม",
+      "rtgs": "lem",
+      "pos": "Klassifikator",
+      "gloss_de": "Klassifikator fuer Buecher",
+      "topic": "Klassifikatoren",
+      "example_th": "ผมอ่านหนังสือสามเล่ม",
+      "example_de": "Ich habe drei Buecher gelesen.",
       "tone": {
         "syllables": [
           {
-            "glyph": "นอน",
+            "glyph": "เล่ม",
             "class": "Tiefkonsonant",
             "syllable": "geschlossen",
             "length": "lang",
-            "tone": "mittel"
+            "tone": "fallend"
           }
         ],
         "initial_class": "Tiefkonsonant",
-        "rule_hint": "Tiefkonsonant + geschlossene Silbe + langer Vokal -> mittel",
+        "rule_hint": "Tiefkonsonant + geschlossene Silbe + langer Vokal + Tonzeichen ่ -> fallend",
         "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "นอน"
+      "forvo_slug": "เล่ม"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
