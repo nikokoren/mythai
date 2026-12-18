@@ -7770,37 +7770,29 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1797524486.0469835,
+  "last_updated": 1797559305.1680696,
   "daily": {
-    "date": "2026-12-17",
-    "day_index": 20804,
-    "index": 122,
+    "date": "2026-12-18",
+    "day_index": 20805,
+    "index": 123,
     "word": {
-      "thai": "เล่ม",
-      "rtgs": "lem",
-      "pos": "Klassifikator",
-      "gloss_de": "Klassifikator fuer Buecher",
-      "topic": "Klassifikatoren",
-      "example_th": "ผมอ่านหนังสือสามเล่ม",
-      "example_de": "Ich habe drei Buecher gelesen.",
+      "thai": "มีนาคม",
+      "rtgs": "minakhom",
+      "pos": "Nomen",
+      "gloss_de": "März",
+      "topic": "Zeit & Kalender",
+      "example_th": "มีนาคมเริ่มอุ่นขึ้น",
+      "example_de": "Im März wird es wärmer.",
       "tone": {
-        "syllables": [
-          {
-            "glyph": "เล่ม",
-            "class": "Tiefkonsonant",
-            "syllable": "geschlossen",
-            "length": "lang",
-            "tone": "fallend"
-          }
-        ],
+        "syllables": null,
         "initial_class": "Tiefkonsonant",
-        "rule_hint": "Tiefkonsonant + geschlossene Silbe + langer Vokal + Tonzeichen ่ -> fallend",
-        "source": "regelbasiert berechnet"
+        "rule_hint": null,
+        "source": "unvollstaendig"
       },
-      "forvo_slug": "เล่ม"
+      "forvo_slug": "มีนาคม"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
