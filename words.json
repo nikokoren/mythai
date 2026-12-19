@@ -7770,29 +7770,29 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1797610029.5284307,
+  "last_updated": 1797645467.432266,
   "daily": {
-    "date": "2026-12-18",
-    "day_index": 20805,
-    "index": 123,
+    "date": "2026-12-19",
+    "day_index": 20806,
+    "index": 124,
     "word": {
-      "thai": "มีนาคม",
-      "rtgs": "minakhom",
-      "pos": "Nomen",
-      "gloss_de": "März",
-      "topic": "Zeit & Kalender",
-      "example_th": "มีนาคมเริ่มอุ่นขึ้น",
-      "example_de": "Im März wird es wärmer.",
+      "thai": "ลดราคา",
+      "rtgs": "lot rakha",
+      "pos": "Verb/Nomen",
+      "gloss_de": "Rabatt; reduzieren",
+      "topic": "Einkaufen & Geld",
+      "example_th": "มี ลดราคา สำหรับนักเรียนไหม",
+      "example_de": "Gibt es einen Rabatt für Schüler?",
       "tone": {
         "syllables": null,
         "initial_class": "Tiefkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "มีนาคม"
+      "forvo_slug": "ลดราคา"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
