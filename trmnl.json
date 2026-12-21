@@ -1,35 +1,35 @@
 {
   "daily": {
-    "date": "2026-12-20",
-    "day_index": 20807,
-    "index": 125,
+    "date": "2026-12-21",
+    "day_index": 20808,
+    "index": 126,
     "word": {
-      "thai": "ทอด",
-      "rtgs": "thot",
-      "pos": "Verb",
-      "gloss_de": "frittieren; braten",
-      "topic": "Essen & Trinken",
-      "example_th": "ร้านนี้ ทอด ปลากรอบดี",
-      "example_de": "Dieser Laden frittiert Fisch sehr knusprig.",
+      "thai": "คุณ",
+      "rtgs": "khun",
+      "pos": "Pronomen",
+      "gloss_de": "du; Sie",
+      "topic": "Pronomen",
+      "example_th": "คุณพูดภาษาไทยได้ไหม",
+      "example_de": "Sprechen Sie Thai?",
       "tone": {
         "syllables": [
           {
-            "glyph": "ทอด",
+            "glyph": "คุณ",
             "class": "Tiefkonsonant",
             "syllable": "geschlossen",
-            "length": "lang",
-            "tone": "fallend"
+            "length": "kurz",
+            "tone": "mittel"
           }
         ],
         "initial_class": "Tiefkonsonant",
-        "rule_hint": "Tiefkonsonant + geschlossene Silbe + langer Vokal -> fallend",
+        "rule_hint": "Tiefkonsonant + geschlossene Silbe + kurzer Vokal -> mittel",
         "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "ทอด"
+      "forvo_slug": "คุณ"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1797781008.024995,
+  "phase": "vormittag",
+  "last_updated": 1797818228.8303847,
   "word_count": 383,
   "cycle": 54
 }
