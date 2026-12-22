@@ -7770,37 +7770,37 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1797882209.385883,
+  "last_updated": 1797911149.8968282,
   "daily": {
-    "date": "2026-12-21",
-    "day_index": 20808,
-    "index": 126,
+    "date": "2026-12-22",
+    "day_index": 20809,
+    "index": 127,
     "word": {
-      "thai": "คุณ",
-      "rtgs": "khun",
-      "pos": "Pronomen",
-      "gloss_de": "du; Sie",
-      "topic": "Pronomen",
-      "example_th": "คุณพูดภาษาไทยได้ไหม",
-      "example_de": "Sprechen Sie Thai?",
+      "thai": "นะ",
+      "rtgs": "na",
+      "pos": "Partikel",
+      "gloss_de": "abschwaechende Partikel; ja?",
+      "topic": "Grammatik & Partikeln",
+      "example_th": "ไปกันนะ",
+      "example_de": "Lass uns gehen, ja?",
       "tone": {
         "syllables": [
           {
-            "glyph": "คุณ",
+            "glyph": "นะ",
             "class": "Tiefkonsonant",
-            "syllable": "geschlossen",
+            "syllable": "offen",
             "length": "kurz",
-            "tone": "mittel"
+            "tone": "hoch"
           }
         ],
         "initial_class": "Tiefkonsonant",
-        "rule_hint": "Tiefkonsonant + geschlossene Silbe + kurzer Vokal -> mittel",
+        "rule_hint": "Tiefkonsonant + offene Silbe + kurzer Vokal -> hoch",
         "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "คุณ"
+      "forvo_slug": "นะ"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
