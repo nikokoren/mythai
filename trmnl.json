@@ -1,35 +1,27 @@
 {
   "daily": {
-    "date": "2026-12-22",
-    "day_index": 20809,
-    "index": 127,
+    "date": "2026-12-23",
+    "day_index": 20810,
+    "index": 128,
     "word": {
-      "thai": "นะ",
-      "rtgs": "na",
-      "pos": "Partikel",
-      "gloss_de": "abschwaechende Partikel; ja?",
-      "topic": "Grammatik & Partikeln",
-      "example_th": "ไปกันนะ",
-      "example_de": "Lass uns gehen, ja?",
+      "thai": "ดอกไม้",
+      "rtgs": "dok mai",
+      "pos": "Nomen",
+      "gloss_de": "Blume",
+      "topic": "Natur & Orte",
+      "example_th": "ดอกไม้ ในแจกันหอมดี",
+      "example_de": "Die Blumen in der Vase duften gut.",
       "tone": {
-        "syllables": [
-          {
-            "glyph": "นะ",
-            "class": "Tiefkonsonant",
-            "syllable": "offen",
-            "length": "kurz",
-            "tone": "hoch"
-          }
-        ],
-        "initial_class": "Tiefkonsonant",
-        "rule_hint": "Tiefkonsonant + offene Silbe + kurzer Vokal -> hoch",
-        "source": "regelbasiert berechnet"
+        "syllables": null,
+        "initial_class": "Mittelkonsonant",
+        "rule_hint": null,
+        "source": "unvollstaendig"
       },
-      "forvo_slug": "นะ"
+      "forvo_slug": "ดอกไม้"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1797960458.9401803,
+  "phase": "vormittag",
+  "last_updated": 1797995614.48277,
   "word_count": 383,
   "cycle": 54
 }
