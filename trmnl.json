@@ -1,27 +1,35 @@
 {
   "daily": {
-    "date": "2026-12-23",
-    "day_index": 20810,
-    "index": 128,
+    "date": "2026-12-24",
+    "day_index": 20811,
+    "index": 129,
     "word": {
-      "thai": "ดอกไม้",
-      "rtgs": "dok mai",
+      "thai": "หมวก",
+      "rtgs": "muak",
       "pos": "Nomen",
-      "gloss_de": "Blume",
-      "topic": "Natur & Orte",
-      "example_th": "ดอกไม้ ในแจกันหอมดี",
-      "example_de": "Die Blumen in der Vase duften gut.",
+      "gloss_de": "Hut",
+      "topic": "Kleidung",
+      "example_th": "หมวกใบนี้กันแดดดี",
+      "example_de": "Dieser Hut schützt gut vor der Sonne.",
       "tone": {
-        "syllables": null,
-        "initial_class": "Mittelkonsonant",
-        "rule_hint": null,
-        "source": "unvollstaendig"
+        "syllables": [
+          {
+            "glyph": "หมวก",
+            "class": "Hochkonsonant",
+            "syllable": "geschlossen",
+            "length": "lang",
+            "tone": "tief"
+          }
+        ],
+        "initial_class": "Hochkonsonant",
+        "rule_hint": "Hochkonsonant + geschlossene Silbe + langer Vokal -> tief",
+        "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "ดอกไม้"
+      "forvo_slug": "หมวก"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1798045631.982297,
+  "phase": "vormittag",
+  "last_updated": 1798081572.9632838,
   "word_count": 383,
   "cycle": 54
 }
