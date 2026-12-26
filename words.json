@@ -7770,29 +7770,29 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1798218512.767768,
+  "last_updated": 1798253498.9357903,
   "daily": {
-    "date": "2026-12-25",
-    "day_index": 20812,
-    "index": 130,
+    "date": "2026-12-26",
+    "day_index": 20813,
+    "index": 131,
     "word": {
-      "thai": "สบาย",
-      "rtgs": "sabai",
-      "pos": "Adjektiv",
-      "gloss_de": "angenehm; wohl",
-      "topic": "Gesundheit & Koerper",
-      "example_th": "วันนี้รู้สึก สบาย ดี",
-      "example_de": "Heute fühle ich mich wohl.",
+      "thai": "ทำความสะอาด",
+      "rtgs": "tham khwam sa-at",
+      "pos": "Verb",
+      "gloss_de": "reinigen",
+      "topic": "Wohnen & Haushalt",
+      "example_th": "เราจะ ทำความสะอาด บ้านวันอาทิตย์",
+      "example_de": "Wir reinigen das Haus am Sonntag.",
       "tone": {
         "syllables": null,
-        "initial_class": "Hochkonsonant",
+        "initial_class": "Tiefkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "สบาย"
+      "forvo_slug": "ทำความสะอาด"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
