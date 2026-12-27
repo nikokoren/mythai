@@ -1,27 +1,27 @@
 {
   "daily": {
-    "date": "2026-12-26",
-    "day_index": 20813,
-    "index": 131,
+    "date": "2026-12-27",
+    "day_index": 20814,
+    "index": 132,
     "word": {
-      "thai": "ทำความสะอาด",
-      "rtgs": "tham khwam sa-at",
-      "pos": "Verb",
-      "gloss_de": "reinigen",
-      "topic": "Wohnen & Haushalt",
-      "example_th": "เราจะ ทำความสะอาด บ้านวันอาทิตย์",
-      "example_de": "Wir reinigen das Haus am Sonntag.",
+      "thai": "รถเมล์",
+      "rtgs": "rot me",
+      "pos": "Nomen",
+      "gloss_de": "Bus",
+      "topic": "Reisen & Verkehr",
+      "example_th": "ฉันขึ้น รถเมล์ สายห้า",
+      "example_de": "Ich nehme den Bus Linie 5.",
       "tone": {
         "syllables": null,
         "initial_class": "Tiefkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "ทำความสะอาด"
+      "forvo_slug": "รถเมล์"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1798301236.5400999,
+  "phase": "vormittag",
+  "last_updated": 1798338218.8182068,
   "word_count": 383,
   "cycle": 54
 }
