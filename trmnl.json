@@ -1,27 +1,27 @@
 {
   "daily": {
-    "date": "2026-12-27",
-    "day_index": 20814,
-    "index": 132,
+    "date": "2026-12-28",
+    "day_index": 20815,
+    "index": 133,
     "word": {
-      "thai": "รถเมล์",
-      "rtgs": "rot me",
+      "thai": "รูปภาพ",
+      "rtgs": "rup phap",
       "pos": "Nomen",
-      "gloss_de": "Bus",
-      "topic": "Reisen & Verkehr",
-      "example_th": "ฉันขึ้น รถเมล์ สายห้า",
-      "example_de": "Ich nehme den Bus Linie 5.",
+      "gloss_de": "Bild",
+      "topic": "Freizeit & Medien",
+      "example_th": "ขอดูรูปภาพเพิ่มเติม",
+      "example_de": "Kann ich mehr Bilder sehen?",
       "tone": {
         "syllables": null,
         "initial_class": "Tiefkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "รถเมล์"
+      "forvo_slug": "รูปภาพ"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1798390298.1972153,
+  "phase": "vormittag",
+  "last_updated": 1798425882.254707,
   "word_count": 383,
   "cycle": 54
 }
