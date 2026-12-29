@@ -1,27 +1,27 @@
 {
   "daily": {
-    "date": "2026-12-28",
-    "day_index": 20815,
-    "index": 133,
+    "date": "2026-12-29",
+    "day_index": 20816,
+    "index": 134,
     "word": {
-      "thai": "รูปภาพ",
-      "rtgs": "rup phap",
+      "thai": "วันอังคาร",
+      "rtgs": "wan angkhan",
       "pos": "Nomen",
-      "gloss_de": "Bild",
-      "topic": "Freizeit & Medien",
-      "example_th": "ขอดูรูปภาพเพิ่มเติม",
-      "example_de": "Kann ich mehr Bilder sehen?",
+      "gloss_de": "Dienstag",
+      "topic": "Zeit & Kalender",
+      "example_th": "ฉันมีคลาสโยคะทุก วันอังคาร",
+      "example_de": "Ich habe jeden Dienstag einen Yogakurs.",
       "tone": {
         "syllables": null,
         "initial_class": "Tiefkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "รูปภาพ"
+      "forvo_slug": "วันอังคาร"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1798490469.9232485,
+  "phase": "vormittag",
+  "last_updated": 1798518964.950326,
   "word_count": 383,
   "cycle": 54
 }
