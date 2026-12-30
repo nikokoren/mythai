@@ -7770,29 +7770,30 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1798566502.3244855,
+  "last_updated": 1798601045.7522192,
   "daily": {
-    "date": "2026-12-29",
-    "day_index": 20816,
-    "index": 134,
+    "date": "2026-12-30",
+    "day_index": 20817,
+    "index": 135,
     "word": {
-      "thai": "วันอังคาร",
-      "rtgs": "wan angkhan",
-      "pos": "Nomen",
-      "gloss_de": "Dienstag",
-      "topic": "Zeit & Kalender",
-      "example_th": "ฉันมีคลาสโยคะทุก วันอังคาร",
-      "example_de": "Ich habe jeden Dienstag einen Yogakurs.",
+      "thai": "ได้โปรด",
+      "rtgs": "dai prot",
+      "pos": "Adverb",
+      "gloss_de": "bitte",
+      "topic": "Begruessung & Hoeflichkeit",
+      "example_th": "ช่วยเปิดหน้าต่างให้หน่อย ได้โปรด",
+      "example_de": "Bitte öffne das Fenster.",
       "tone": {
         "syllables": null,
-        "initial_class": "Tiefkonsonant",
+        "initial_class": "Mittelkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "วันอังคาร"
+      "forvo_slug": "ได้โปรด",
+      "notes": "Sehr formell/schriftsprachlich. Im Alltag: กรุณา oder ...หน่อย."
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
