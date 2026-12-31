@@ -1,28 +1,27 @@
 {
   "daily": {
-    "date": "2026-12-30",
-    "day_index": 20817,
-    "index": 135,
+    "date": "2026-12-31",
+    "day_index": 20818,
+    "index": 136,
     "word": {
-      "thai": "ได้โปรด",
-      "rtgs": "dai prot",
-      "pos": "Adverb",
-      "gloss_de": "bitte",
-      "topic": "Begruessung & Hoeflichkeit",
-      "example_th": "ช่วยเปิดหน้าต่างให้หน่อย ได้โปรด",
-      "example_de": "Bitte öffne das Fenster.",
+      "thai": "ปลอดภัย",
+      "rtgs": "plot phai",
+      "pos": "Adjektiv",
+      "gloss_de": "sicher",
+      "topic": "Eigenschaften",
+      "example_th": "ถนนเส้นนี้ ปลอดภัย ในเวลากลางวัน",
+      "example_de": "Diese Straße ist am Tag sicher.",
       "tone": {
         "syllables": null,
         "initial_class": "Mittelkonsonant",
         "rule_hint": null,
         "source": "unvollstaendig"
       },
-      "forvo_slug": "ได้โปรด",
-      "notes": "Sehr formell/schriftsprachlich. Im Alltag: กรุณา oder ...หน่อย."
+      "forvo_slug": "ปลอดภัย"
     }
   },
-  "phase": "nachmittag",
-  "last_updated": 1798651866.3724337,
+  "phase": "vormittag",
+  "last_updated": 1798687999.4220076,
   "word_count": 383,
   "cycle": 54
 }
