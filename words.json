@@ -7770,29 +7770,37 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1798739143.330805,
+  "last_updated": 1798774861.9674392,
   "daily": {
-    "date": "2026-12-31",
-    "day_index": 20818,
-    "index": 136,
+    "date": "2027-01-01",
+    "day_index": 20819,
+    "index": 137,
     "word": {
-      "thai": "ปลอดภัย",
-      "rtgs": "plot phai",
-      "pos": "Adjektiv",
-      "gloss_de": "sicher",
-      "topic": "Eigenschaften",
-      "example_th": "ถนนเส้นนี้ ปลอดภัย ในเวลากลางวัน",
-      "example_de": "Diese Straße ist am Tag sicher.",
+      "thai": "น้อง",
+      "rtgs": "nong",
+      "pos": "Nomen",
+      "gloss_de": "jüngeres Geschwister",
+      "topic": "Familie & Menschen",
+      "example_th": "น้อง เล่นกับเพื่อนข้างบ้าน",
+      "example_de": "Mein jüngeres Geschwister spielt mit dem Nachbarskind.",
       "tone": {
-        "syllables": null,
-        "initial_class": "Mittelkonsonant",
-        "rule_hint": null,
-        "source": "unvollstaendig"
+        "syllables": [
+          {
+            "glyph": "น้อง",
+            "class": "Tiefkonsonant",
+            "syllable": "geschlossen",
+            "length": "lang",
+            "tone": "hoch"
+          }
+        ],
+        "initial_class": "Tiefkonsonant",
+        "rule_hint": "Tiefkonsonant + geschlossene Silbe + langer Vokal + Tonzeichen ้ -> hoch",
+        "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "ปลอดภัย"
+      "forvo_slug": "น้อง"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
