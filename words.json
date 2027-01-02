@@ -7770,37 +7770,37 @@
       "forvo_slug": "ตั๋ว"
     }
   ],
-  "last_updated": 1798826376.4867237,
+  "last_updated": 1798859759.370978,
   "daily": {
-    "date": "2027-01-01",
-    "day_index": 20819,
-    "index": 137,
+    "date": "2027-01-02",
+    "day_index": 20820,
+    "index": 138,
     "word": {
-      "thai": "น้อง",
-      "rtgs": "nong",
-      "pos": "Nomen",
-      "gloss_de": "jüngeres Geschwister",
-      "topic": "Familie & Menschen",
-      "example_th": "น้อง เล่นกับเพื่อนข้างบ้าน",
-      "example_de": "Mein jüngeres Geschwister spielt mit dem Nachbarskind.",
+      "thai": "เค็ม",
+      "rtgs": "khem",
+      "pos": "Adjektiv",
+      "gloss_de": "salzig",
+      "topic": "Essen & Trinken",
+      "example_th": "ซุปเค็มไป เติมน้ำได้ไหม",
+      "example_de": "Die Suppe ist zu salzig, können Sie Wasser nachfüllen?",
       "tone": {
         "syllables": [
           {
-            "glyph": "น้อง",
+            "glyph": "เค็ม",
             "class": "Tiefkonsonant",
             "syllable": "geschlossen",
-            "length": "lang",
-            "tone": "hoch"
+            "length": "kurz",
+            "tone": "mittel"
           }
         ],
         "initial_class": "Tiefkonsonant",
-        "rule_hint": "Tiefkonsonant + geschlossene Silbe + langer Vokal + Tonzeichen ้ -> hoch",
+        "rule_hint": "Tiefkonsonant + geschlossene Silbe + kurzer Vokal -> mittel",
         "source": "regelbasiert berechnet"
       },
-      "forvo_slug": "น้อง"
+      "forvo_slug": "เค็ม"
     }
   },
   "word_count": 383,
   "cycle": 54,
-  "phase": "nachmittag"
+  "phase": "vormittag"
 }
